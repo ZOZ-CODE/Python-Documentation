@@ -49,9 +49,13 @@ age = 69
 but in variables we have types of it
 
 1 - integer
+<br>
 2 - float
+<br>
 3 - string
+<br>
 4 - boolean
+<br>
 
 #### EXAMPLE:
 
