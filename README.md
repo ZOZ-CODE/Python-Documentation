@@ -31,6 +31,6 @@ mutli-line => ''' Comment ''' or """ Comment """
 #### EXAMPLE:
 
 ```python
-name = "Veo"
-age = 15
+name = "mark"
+age = 69
 ```
