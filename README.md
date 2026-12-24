@@ -6,7 +6,7 @@ use '\n' to print new line
 
 EXAMPLE:
 
-python```
+```python
 print("Hello World!\n")
 ```
 
