@@ -36,7 +36,7 @@ this is a multiline comment
 ```
 
 ## 4 - variables:
-	type a name like (num) and assign a value for it
+type a name like (num) and assign a value for it
 
 #### EXAMPLE:
 
