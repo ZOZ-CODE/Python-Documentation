@@ -16,11 +16,18 @@ use '\t'
 
 3 - comments:
 
-	1 - single-line => '#'
-	2 - mutli-line => ''' Comment ''' or """ Comment """
+single-line => '#'
+mutli-line => ''' Comment ''' or """ Comment """
+
+EXAMPLE:
+
+```python
+# this is a comment
+```
+
 4 - variables:
 	type a name like (num) and assign a value for it
 
 	EXAMPLE
 
-		
+	
