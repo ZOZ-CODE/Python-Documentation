@@ -37,12 +37,29 @@ this is a multiline comment
 
 ## 4 - variables:
 type a name like (num) and assign a value for it
+the variable is like a box that store a specific data in the memory
 
 #### EXAMPLE:
 
 ```python
 name = "mark"
 age = 69
+```
+
+but in variables we have types of it
+
+1 - integer
+2 - float
+3 - string
+4 - boolean
+
+#### EXAMPLE:
+
+```python
+age = 17			# integer
+GPA = 4.5			# float
+name = "mark"		# string
+amIHungry = True	# boolean
 ```
 
 ## 5 - input:
