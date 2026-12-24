@@ -22,8 +22,8 @@ print("Hello\tWorld!")
 
 ## 3 - comments:
 
-single-line => '#'
-mutli-line => ''' Comment ''' or """ Comment """
+single-line = '#'
+mutli-line = ''' Comment ''' or """ Comment """
 
 #### EXAMPLE:
 
