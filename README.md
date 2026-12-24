@@ -1,34 +1,34 @@
 # Our notebook in Python
 
-1 - new line:
+## 1 - new line:
 
 use '\n' to print new line
 
-### EXAMPLE:
+#### EXAMPLE:
 
 ```python
 print("Hello World!\n")
 ```
 
-2 - tab:
+## 2 - tab:
 
 use '\t'
 
-3 - comments:
+## 3 - comments:
 
 single-line => '#'
 mutli-line => ''' Comment ''' or """ Comment """
 
-### EXAMPLE:
+#### EXAMPLE:
 
 ```python
 # this is a comment
 ```
 
-4 - variables:
+## 4 - variables:
 	type a name like (num) and assign a value for it
 
-### EXAMPLE:
+#### EXAMPLE:
 
 ```python
 name = "Veo"
