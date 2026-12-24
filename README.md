@@ -14,6 +14,12 @@ print("Hello World!\n")
 
 use '\t'
 
+#### EXAMPLE:
+
+```python
+print("Hello\tWorld!")
+```
+
 ## 3 - comments:
 
 single-line => '#'
