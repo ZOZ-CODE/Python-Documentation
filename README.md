@@ -29,6 +29,10 @@ mutli-line => ''' Comment ''' or """ Comment """
 
 ```python
 # this is a comment
+
+'''
+this is a multiline comment
+'''
 ```
 
 ## 4 - variables:
